@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- The updater of older versions looks for this exact name: do not change it -->
+    <AssemblyName>EscritorioFisico</AssemblyName>
+    <RootNamespace>PhysicsDesktop</RootNamespace>
+    <AssemblyTitle>Escritorio con físicas</AssemblyTitle>
+    <Version>0.9.23</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>icono.ico</ApplicationIcon>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="bin/**;obj/**;out/**" />
+    <!-- Everything travels inside the .exe. EmbeddedFiles.cs extracts the resources that start with "pieza/" -->
+    <EmbeddedResource Include="web/**" Exclude="web/js/demo/**" LogicalName="pieza/web/$([System.String]::Copy('%(RecursiveDir)').Replace('\','/'))%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2/1.0.2592.51/lib/net462/Microsoft.Web.WebView2.Core.dll" LogicalName="pieza/Microsoft.Web.WebView2.Core.dll" />
+    <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2/1.0.2592.51/runtimes/win-x64/native/WebView2Loader.dll" LogicalName="pieza/WebView2Loader.dll" />
+    <Reference Include="System.Web.Extensions;System.IO.Compression;System.IO.Compression.FileSystem;System.Windows.Forms;System.Drawing" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2592.51" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

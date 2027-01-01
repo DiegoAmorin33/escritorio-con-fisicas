@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an idea or an improvement
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Spanish. / Puedes escribir en inglés o en español.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Tell what you're trying to do and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would it work?
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version (optional)
+      placeholder: 0.9.21

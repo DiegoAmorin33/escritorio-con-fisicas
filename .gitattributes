@@ -1,0 +1,7 @@
+# Same bytes on every machine: the web files are embedded in the .exe,
+# so converting line endings would change the build.
+* text=auto eol=lf
+
+*.woff2 binary
+*.png binary
+*.ico binary

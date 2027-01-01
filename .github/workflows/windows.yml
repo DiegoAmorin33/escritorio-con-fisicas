@@ -1,0 +1,47 @@
+name: Real Windows
+
+# Starts the program on a real Windows and checks it, with screenshots. It is apart from CI on
+# purpose: a graphical test can fail because of the machine, and that must not block a release.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  start-the-program:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build
+        run: dotnet build app -c Release
+
+      - name: Start the program and check it
+        run: ./tests/windows/run.ps1
+
+      - name: Keep the screenshots and the log
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: real-windows
+          path: out-windows/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,98 @@
+{
+  "type": "escritorio-fisico-theme",
+  "version": 1,
+  "name": "Workshop",
+  "menu": "light",
+  "gravity": 1,
+  "bounciness": 0.2,
+  "background": {
+    "type": "room"
+  },
+  "window": {
+    "color": "#5c3d28",
+    "op": 92,
+    "dim": 25,
+    "blur": 0
+  },
+  "bin": {
+    "skin": "steel",
+    "x": 0.97,
+    "y": 1,
+    "z": 5,
+    "c1": "#b08a5a",
+    "c2": "#7a5230"
+  },
+  "shelves": [
+    {
+      "x": 0.03,
+      "y": 0.16,
+      "w": 0.26,
+      "h": 0.36,
+      "z": 5,
+      "angle": 0,
+      "tex": "Roble"
+    },
+    {
+      "x": 0.6,
+      "y": 0.2,
+      "w": 0.2,
+      "h": 0.017,
+      "z": 5,
+      "angle": 0,
+      "tex": "Pino"
+    },
+    {
+      "x": 0.77,
+      "y": 0.36,
+      "w": 0.2,
+      "h": 0.017,
+      "z": 5,
+      "angle": 0,
+      "tex": "Pino"
+    },
+    {
+      "x": 0.05,
+      "y": 0.7,
+      "w": 0.17,
+      "h": 0.017,
+      "z": 5,
+      "angle": 0,
+      "tex": "Nogal"
+    },
+    {
+      "x": 0.79,
+      "y": 0.62,
+      "w": 0.12,
+      "h": 0.017,
+      "z": 5,
+      "angle": 0.32,
+      "tex": "Metal"
+    }
+  ],
+  "shapes": [],
+  "waters": [],
+  "nails": [
+    {
+      "x": 0.33,
+      "y": 0.12,
+      "len": 0.12,
+      "z": 5
+    },
+    {
+      "x": 0.36,
+      "y": 0.12,
+      "len": 0.18,
+      "z": 5
+    }
+  ],
+  "cradles": [
+    {
+      "x": 0.62,
+      "y": 0.3,
+      "len": 0.14,
+      "z": 5,
+      "count": 3
+    }
+  ],
+  "textures": []
+}

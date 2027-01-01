@@ -1,0 +1,119 @@
+name: Release
+
+# Two ways to prepare a version. Both leave a DRAFT release to review and publish:
+# - By hand: Actions > Release > Run workflow, with "Create a draft release" ticked. It uses the
+#   <Version> of the .csproj, and the tag is created when the draft is published.
+# - Pushing a tag such as v1.2.3, which must match that <Version>.
+# By hand without the tick is a rehearsal: it tests and packs, but attests and releases nothing.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: Create a draft release
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Install web tools
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Web tests
+        run: npm test
+
+      - name: App tests
+        run: dotnet test tests/app
+
+      - name: Check the tag, build and pack
+        if: github.event_name == 'push'
+        env:
+          TAG: ${{ github.ref_name }}
+        run: ./tools/pack.ps1 -Tag $env:TAG
+
+      - name: Build and pack
+        if: github.event_name != 'push'
+        run: ./tools/pack.ps1
+
+      - name: Hand the files to the next job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-files
+          path: out/
+          if-no-files-found: error
+          retention-days: 14
+
+  # Separate job, so the write permissions never reach npm packages or the build.
+  draft-release:
+    if: github.event_name == 'push' || inputs.draft
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # create the draft release
+      id-token: write # sign the attestation
+      attestations: write # store the attestation
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-files
+          path: out
+
+      - name: Attest where the ZIP and the .exe come from
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: |
+            out/EscritorioFisico-*.zip
+            out/EscritorioFisico-*/EscritorioFisico.exe
+
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          zip="$(basename out/EscritorioFisico-*.zip)"
+          version="${zip#EscritorioFisico-}"
+          version="${version%.zip}"
+          tag="v${version}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            # Publishing a draft creates its tag, which starts this workflow again: nothing to do.
+            echo "::notice::There is already a release or a draft for ${tag}. To rebuild it, delete it first."
+            exit 0
+          fi
+          cat > notes.md <<EOF
+          (Write here what changed.)
+
+          ---
+          Built by GitHub Actions from the source code of this tag. To check your download with the [GitHub CLI](https://cli.github.com/):
+
+          \`\`\`
+          gh attestation verify ${zip} --repo ${GH_REPO}
+          \`\`\`
+          EOF
+          gh release create "$tag" "out/${zip}" --draft --target "$GITHUB_SHA" --title "$version" --notes-file notes.md

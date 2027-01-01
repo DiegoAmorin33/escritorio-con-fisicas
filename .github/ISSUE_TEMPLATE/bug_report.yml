@@ -1,0 +1,62 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Spanish. / Puedes escribir en inglés o en español.
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: It's on the first line of README.txt, or right-click EscritorioFisico.exe > Properties > Details.
+      placeholder: 0.9.21
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      description: Press Win + R, type winver and press Enter.
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: monitors
+    attributes:
+      label: Monitors and scale
+      description: How many monitors, and the scale of each one (Windows Settings > System > Display > Scale).
+      placeholder: 2 monitors, 100% and 150%
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: You can drag a screenshot or a video here. Check that it doesn't show anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open…
+        2. Right-click…
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: |
+        Paste the contents of `%LOCALAPPDATA%\EscritorioFisico\registro.txt`. It starts over each time the program opens, so copy it before opening it again.
+        **Issues are public.** The log includes the program's folder, which may contain your Windows user name, and it might include names of files or folders. Read it and remove anything private first.
+      render: text

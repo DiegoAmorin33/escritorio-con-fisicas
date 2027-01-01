@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Tests of the rules that do not need Windows. They compile the source files directly, so they also run on Linux. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>PhysicsDesktop.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\app\Backups\BackupFile.cs" Link="App\BackupFile.cs" />
+    <Compile Include="..\..\app\Backups\BackupRotation.cs" Link="App\BackupRotation.cs" />
+    <Compile Include="..\..\app\Desktop\CoverageLevel.cs" Link="App\CoverageLevel.cs" />
+    <Compile Include="..\..\app\Desktop\ScreenCoverage.cs" Link="App\ScreenCoverage.cs" />
+    <Compile Include="..\..\app\Explorer\DesktopIni.cs" Link="App\DesktopIni.cs" />
+    <Compile Include="..\..\app\Files\FileNames.cs" Link="App\FileNames.cs" />
+    <Compile Include="..\..\app\Files\FileSearch.cs" Link="App\FileSearch.cs" />
+    <Compile Include="..\..\app\Files\MovedFolderFinder.cs" Link="App\MovedFolderFinder.cs" />
+    <Compile Include="..\..\app\Files\ZipEncryption.cs" Link="App\ZipEncryption.cs" />
+    <Compile Include="..\..\app\Language\DictionaryFile.cs" Link="App\DictionaryFile.cs" />
+    <Compile Include="..\..\app\Language\LanguageChoice.cs" Link="App\LanguageChoice.cs" />
+    <Compile Include="..\..\app\Page\PageAddress.cs" Link="App\PageAddress.cs" />
+    <Compile Include="..\..\app\Updates\DownloadCheck.cs" Link="App\DownloadCheck.cs" />
+    <Compile Include="..\..\app\Updates\ExeReplacer.cs" Link="App\ExeReplacer.cs" />
+    <Compile Include="..\..\app\Updates\Release.cs" Link="App\Release.cs" />
+    <Compile Include="..\..\app\Updates\ReleaseSelector.cs" Link="App\ReleaseSelector.cs" />
+    <Compile Include="..\..\app\Updates\VersionNumber.cs" Link="App\VersionNumber.cs" />
+    <Compile Include="..\..\app\Usage\UsageStatistics.cs" Link="App\UsageStatistics.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

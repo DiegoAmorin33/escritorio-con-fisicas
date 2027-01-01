@@ -1,0 +1,142 @@
+ESCRITORIO CON FÍSICAS - versión 0.9.23 de prueba
+
+SI YA TENÍAS OTRA VERSIÓN
+Sal primero de ella (icono junto al reloj > "Salir"). Tus posiciones se conservan.
+Si activaste "Arrancar con Windows", al abrir esta versión pasa a arrancar esta. No borres su carpeta.
+
+ABRIR
+1. Clic derecho en el ZIP > "Extraer todo". El programa es un solo archivo.
+2. Doble clic en EscritorioFisico.exe.
+3. Si Windows avisa de "editor desconocido", es porque el programa no está firmado.
+   Para seguir: "Más información" > "Ejecutar de todas formas".
+
+IDIOMA
+Empieza en el idioma de tu Windows. Se cambia en Ajustes > "Idioma": español, inglés, portugués, francés, alemán o italiano.
+Los nombres que ya hayas puesto a tus cosas no se traducen.
+
+VOLVER AL ESCRITORIO NORMAL
+Clic derecho en el icono junto al reloj > "Ver mi escritorio normal" o "Salir".
+Puede estar escondido detrás de la flecha ^ de la barra de tareas.
+
+WALLPAPER ENGINE
+Si está abierto, el fondo animado se ve detrás de tus iconos. Se activa o desactiva
+en el icono junto al reloj > "Ver el fondo animado (Wallpaper Engine)".
+Mientras tanto se esconden los iconos de Windows, y vuelven al pausar o salir.
+Si alguna vez no volvieran: clic derecho en el escritorio > Ver > Mostrar iconos del escritorio.
+
+TUS CARPETAS
+Las carpetas del escritorio salen como cajas. Un clic las elige y doble clic las abre aquí; el clic derecho
+> "Modo" las cambia a tier list, gacha o icono normal, y "Explorador" las abre en Windows.
+"Copiar" crea otra vista de la misma carpeta: no duplica archivos en el disco.
+
+VARIAS COSAS A LA VEZ
+Arrastra un recuadro sobre los iconos (o Ctrl + clic en cada uno, o Ctrl+A). Agarra uno y van todos.
+Clic derecho en la selección: ordenar en fila, tamaño, o crear una estantería, caja, tier list o gacha
+con todo ya dentro. Un recuadro en un hueco vacío sigue abriendo "Crear aquí".
+
+DESHACER
+Ctrl+Z deshace y Ctrl+Y rehace, hasta 40 pasos y mientras el programa esté abierto.
+
+BUSCAR
+Escribe en el escritorio, o Ctrl+F. Busca en el escritorio, en tus cajas y dentro de tus carpetas.
+Intro abre y Ctrl+Intro enseña dónde está.
+
+COLORES
+Abre una carpeta y haz clic derecho en su fondo: color, opacidad y desenfoque, solo para esa o para todas.
+Clic derecho en una carpeta, el cubo o un gacha: cada uno tiene sus colores, por partes.
+"En todas" pone el mismo color a todas tus carpetas del escritorio.
+
+CREAR FORMAS
+Clic derecho en el escritorio > "Crear formas y agua…". Arrastra para dibujar rectángulos, círculos, triángulos y semicírculos.
+Con "A mano" dibujas lo que quieras: al soltar se cierra y se rellena sola. Los iconos chocan con su contorno exacto.
+Relleno o Hueco: en una forma hueca caben cosas. Lo que no cabe se aparta al sitio libre más cercano.
+Forma nueva, Fusionar o Perforar: qué pasa con lo que toque tu dibujo.
+Capa: de 1 (detrás) a 10 (delante). Lo normal es 5. Los iconos chocan solo con lo que está en su misma capa.
+Con "Mover" eliges, agrandas y giras. Rodea varias y haz clic derecho: Fusionar, Unir para moverlas juntas o Recortar.
+Un barco: el casco en la capa 6, una base en la capa 5, rodea todo y "Unir". Clic derecho > Soltar para que flote.
+
+AGUA
+En ese mismo modo, "Agua" dibuja un trozo o llena toda la pantalla. Si dos aguas se tocan, pasan a ser una sola.
+Clic derecho en una forma hueca > "Llenar de agua" hace una pecera.
+Clic derecho en una cosa > "En el agua": 1 flota, 2 queda bajo la superficie, 3 bucea donde la dejes, 4 cerca del fondo, 5 se hunde.
+El agua se mueve cuando algo la toca y al calmarse deja de gastar. También puede tener olas siempre, y entonces sí gasta.
+
+NUEVO
+Clic derecho en el escritorio, en una carpeta o dentro de ella > "Nuevo": carpeta, bloc de notas y, si
+los tienes, Word, Excel, PowerPoint o Paint. Crea archivos de verdad.
+
+NOMBRES DE LOS NIVELES
+Escribe nombres largos: el cuadro de color se ensancha solo y el texto se reparte en líneas para que se lea.
+Para elegir tú el ancho, arrastra la línea que separa el color de los iconos, o clic derecho > "Ancho de los nombres".
+En la tier list de un gacha, cada nivel lleva arriba una franja de color con su nombre y su probabilidad.
+
+LETRA DEL PREMIO
+Clic derecho en un gacha > "Letra del premio": ocho letras incluidas o cualquiera de las instaladas en tu Windows.
+Las licencias de las incluidas están en LICENCIAS.txt.
+
+SI MUEVES UNA CARPETA
+Puedes cambiarla de sitio: su tier list o su gacha conservan el orden. Dentro del escritorio la encuentra sola.
+Si la llevas a otro disco o fuera del escritorio, clic derecho en ella > "Buscar su carpeta…" y elige dónde está.
+Una carpeta equivocada no cambia nada: solo se acepta si dentro están las mismas cosas.
+
+TIER LIST EN EL ESCRITORIO
+Clic derecho en ella: "Plegar" la recoge hacia el borde (la flecha la abre y la cierra),
+"Opacidad en reposo" la aclara hasta que pasas el ratón y "Profundidad" decide con qué choca.
+
+OPCIONES DE WINDOWS
+Clic derecho > "Opciones de Windows": copiar, cortar, cambiar nombre, eliminar y propiedades.
+Esto sí actúa sobre tus archivos de verdad, igual que en el Explorador.
+"Todas las opciones" abre el menú completo de Windows, con lo que añadan tus programas.
+
+MENÚ CLARO U OSCURO
+En Ajustes > "Menú": como Windows, claro u oscuro.
+
+ICONOS
+Si una carpeta tiene un icono propio, se ve con él en vez de como caja. Se elige con clic derecho > "Modo".
+Con Icon Changer abierto, un clic en una carpeta o acceso directo se la pasa.
+"Cambiar icono" (clic derecho) abre Icon Changer si pulsaste en él
+"Añadir al clic derecho"; si no, abre las propiedades de Windows.
+
+DESCOMPRIMIR
+Clic derecho en un .zip > "Descomprimir". Crea una carpeta nueva y no toca el original.
+Los .rar y .7z dependen de que tu Windows los entienda. Con contraseña no funciona.
+
+CUANDO HAY ALGO ABIERTO ENCIMA
+Con una ventana, un juego u otra app encima, el escritorio se queda quieto y deja de calcular y de dibujar.
+Sigue donde estaba al hacer clic en él o al cerrar o minimizar lo que lo tapaba.
+En Ajustes > "Pausar" puedes elegir que solo pare si lo tapan entero, o nunca.
+
+CUÁNTO CONSUME
+Pasa el ratón por el icono junto al reloj: procesador, memoria y la media de la última pausa.
+Clic derecho en él > "Ver siempre cuánto consume" pone un recuadro fijo. Se arrastra, y clic derecho lo oculta.
+La tarjeta gráfica no se incluye. En algunos juegos a pantalla completa el recuadro no se ve, pero la media queda guardada.
+
+COPIAS DE SEGURIDAD
+Se guarda una al día de cómo tienes todo colocado, y quedan las siete últimas. No copia tus archivos.
+En Ajustes: "Volver a esta copia", "Guardar en un archivo…" y "Abrir un archivo…".
+Están en %LOCALAPPDATA%\EscritorioFisico\copias
+
+TEMAS
+En Ajustes: "Guardar tema…" crea un archivo con el aspecto de tu escritorio, para compartirlo, y "Abrir tema…" pone uno.
+No lleva iconos, nombres ni el fondo de Windows, pero sí las imágenes de fondo y texturas que elegiste tú.
+Al abrir un tema se conservan tus iconos y carpetas. Ctrl+Z lo deshace.
+
+TUS ARCHIVOS
+Normalmente estás en "Mover objetos": lanzar y ordenar no toca tus archivos.
+Si activas "Mover archivos" (clic derecho en el escritorio), lo que metas o saques de
+una carpeta se mueve de verdad en el disco. Hay un aviso naranja mientras está activo,
+y se deshace con el botón "Deshacer" o Ctrl+Z hasta que cierres el programa (rehacer no los vuelve a mover).
+Nunca se reemplaza un archivo con el mismo nombre. Al abrir, siempre empieza apagado.
+El cubo no borra en ningún modo (para eso está "Eliminar"): el icono solo deja de verse aquí, y lo puedes sacar.
+
+ACTUALIZACIONES
+Una vez al día mira en GitHub si hay una versión nueva, la descarga y la deja puesta para la próxima vez que lo abras.
+No envía nada tuyo: solo pide la lista de versiones. Se apaga en el icono junto al reloj > "Actualizar solo".
+La versión anterior queda al lado, como EscritorioFisico.anterior.exe, por si la nueva te diera problemas.
+
+SI NO ARRANCA
+Mira %LOCALAPPDATA%\EscritorioFisico\registro.txt: ahí queda anotado qué pasó.
+
+QUITARLO DEL TODO
+Desmarca "Arrancar con Windows", sal del programa y borra su carpeta.
+Las posiciones guardadas están en %LOCALAPPDATA%\EscritorioFisico

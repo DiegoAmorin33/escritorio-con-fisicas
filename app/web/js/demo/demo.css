@@ -1,0 +1,105 @@
+/* Only for the browser demo (js/demo). The Windows program never loads this file. */
+html.demo,
+html.demo body {
+  overscroll-behavior: none;
+}
+
+/* 100vh is taller than the visible part in the browser of a phone */
+html.demo #stage {
+  height: 100%;
+}
+
+html.demo #c {
+  -webkit-touch-callout: none;
+}
+
+/* Below the menus, the folders and the search box */
+#demobar {
+  position: fixed;
+  z-index: 1;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  max-width: calc(100vw - 16px);
+  padding: 4px 4px 4px 16px;
+  border-radius: 14px;
+  background: #f6f1e7;
+  color: #1c2b30;
+  font-size: 15px;
+  line-height: 1.2;
+  box-shadow: 0 6px 20px #0005;
+}
+
+#demobar a {
+  padding: 10px 0;
+  color: #0b5a86;
+  font-weight: 700;
+}
+
+#demobar button {
+  flex: none;
+  width: 40px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 22px;
+}
+
+#demobar button:hover {
+  background: #1c2b3014;
+}
+
+/* The tier list covers the screen, but it lets what is behind show through */
+#tl[style*='display: block'] ~ #demobar,
+html.creando #demobar,
+html.real #demobar {
+  display: none;
+}
+
+/* On small screens the settings do not fit */
+html.demo #bar {
+  max-height: calc(100% - 32px);
+  overflow: auto;
+}
+
+html.demo-bar:not(.creando, .real) #toast {
+  top: 70px;
+}
+
+#demohint {
+  position: fixed;
+  z-index: 1;
+  top: 36%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 88vw;
+  margin: 0;
+  color: #fff;
+  font:
+    600 clamp(26px, 4vw, 44px) / 1.15 Fredoka,
+    system-ui,
+    sans-serif;
+  text-align: center;
+  text-shadow: 0 2px 14px #0b2230b0;
+  pointer-events: none;
+}
+
+/* One hint at a time */
+html.demo-hint #toast {
+  visibility: hidden;
+}
+
+@media (max-width: 480px) {
+  #demobar {
+    gap: 10px;
+    padding-left: 12px;
+    font-size: 14px;
+  }
+}
