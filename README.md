@@ -31,6 +31,8 @@ Turns the Windows desktop into a place where icons fall, get thrown and pile up.
 2. Right-click the ZIP > **Extract All**.
 3. Open `EscritorioFisico.exe`. There is no installer.
 
+![Opening EscritorioFisico.exe from the extracted folder](screenshots/opening.gif)
+
 Windows may warn about an "unknown publisher" because the program isn't signed. To continue: **More info > Run anyway**.
 
 It needs 64-bit Windows 11 with WebView2, which normally comes preinstalled. It hasn't been tested on Windows 10.

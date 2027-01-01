@@ -31,6 +31,8 @@ Convierte el escritorio de Windows en un lugar donde los iconos caen, se lanzan 
 2. Clic derecho en el ZIP > **Extraer todo**.
 3. Abre `EscritorioFisico.exe`. No tiene instalador.
 
+![Abrir EscritorioFisico.exe desde la carpeta extraída](screenshots/opening.gif)
+
 Windows puede avisar de «editor desconocido» porque el programa no está firmado. Para seguir: **Más información > Ejecutar de todas formas**.
 
 Necesita Windows 11 de 64 bits con WebView2, que normalmente ya viene instalado. En Windows 10 no se ha probado.
