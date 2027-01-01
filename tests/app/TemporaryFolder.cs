@@ -11,7 +11,7 @@ namespace PhysicsDesktop.Tests
         /// <summary>Creates a file, with the folders it needs. Use "/" to separate them.</summary>
         public string AddFile(string relativePath, string content = "")
         {
-            var path = System.IO.Path.Combine(Path, relativePath);
+            var path = PathOf(relativePath);
             Directory.CreateDirectory(System.IO.Path.GetDirectoryName(path));
             File.WriteAllText(path, content);
             return path;
@@ -19,7 +19,7 @@ namespace PhysicsDesktop.Tests
 
         public string PathOf(string relativePath)
         {
-            return System.IO.Path.Combine(Path, relativePath);
+            return System.IO.Path.Combine(Path, relativePath.Replace('/', System.IO.Path.DirectorySeparatorChar));
         }
 
         public void Dispose()
